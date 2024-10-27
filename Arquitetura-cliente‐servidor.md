@@ -30,7 +30,7 @@ A dependência da conectividade de rede pode ser um ponto de falha. Portanto, é
 De acordo com Souza (2024) é extremamente importante usar um protocolo seguro como o https para criptografar a comunicação e impossibilitar a interceptação de terceiros, além de utilizar algum mecanismo de autenticação para controlar que apenas usuários autorizados consigam acessar partes do servidor, como por exemplo tokens ou autenticação multi-fator.
 
 
-#### 2.2.6 Limitações
+#### 2.2.5 Limitações
 
 De acordo com Souza (2024) alguns desafios que está arquitetura enfrenta é a confiabilidade de rede e latência, como se comunicam através da rede pode haver atrasos.
 
